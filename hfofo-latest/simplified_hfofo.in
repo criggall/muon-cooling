@@ -4,6 +4,9 @@ physics QGSP_BIC doStochastics=0
 
 ### PARAMETERS ###
 
+# Step size:
+param maxStep=0.1
+
 # Constants:
 param m=105.7 #MeV
 param c=2.997925*10^8 #m/s
@@ -80,9 +83,9 @@ param Tavg2=-0.0006500556911088911
 
 # Finding transfer matrix:
 beam gaussian particle=mu+ nEvents=1 \
-beamZ=500.0 beamX=$X beamY=$Y beamXp=$Xp beamYp=$Yp \ 
+beamZ=500.0 beamX=$X beamY=$Y beamXp=$Xp beamYp=$Yp*(1+1/10) \ 
 sigmaX=0.0 sigmaY=0.0 sigmaXp=0.0 sigmaYp=0.0 \ 
-meanMomentum=$p sigmaP=0.0 meanT=0.0-3.8e-4 sigmaT=0.0
+meanMomentum=$p sigmaP=0.0 meanT=0.0 sigmaT=0.0
 
 ### REFERENCE PARTICLE ###
 
